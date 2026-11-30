@@ -217,12 +217,12 @@
         },
         "anyrun-sdk": {
             "hashes": [
-                "sha256:538a565573063d36c9daddc4b0def5f6706af02d909b82ba2f190e33f92490bd",
-                "sha256:e4bc619f6862f14de09b5e47056c4030c958e64b986594130b2e8080c4a9df3d"
+                "sha256:0e37dc756dc8c9f5c2a9df6c53931a7f67a4eeab4f023ffc8a68accbcd74214e",
+                "sha256:2d68f135d862013b40234dff6e1fc20d127a8b897d72bdd8671b8b8a4761b30b"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.9'",
-            "version": "==1.17.1"
+            "version": "==1.17.2"
         },
         "attrs": {
             "hashes": [
