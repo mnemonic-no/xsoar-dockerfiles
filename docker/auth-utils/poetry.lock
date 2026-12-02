@@ -285,14 +285,14 @@ typing-extensions = ">=4.0.0"
 
 [[package]]
 name = "azure-kusto-data"
-version = "6.0.5"
+version = "6.0.6"
 description = "Kusto Data Client"
 optional = false
 python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "azure_kusto_data-6.0.5-py3-none-any.whl", hash = "sha256:8ef088f4ce7966a1b2d00e8a2c105cf02e42f2386ba1a2f6e5b4666d470163a5"},
-    {file = "azure_kusto_data-6.0.5.tar.gz", hash = "sha256:385982a43e77ef7971b38a4770cdc489775a62475dcde798a0abccbaa493d208"},
+    {file = "azure_kusto_data-6.0.6-py3-none-any.whl", hash = "sha256:de9db3e0bc30a317cebe75a7a39ce6deab5b4052ab01f606a6d0977b6a82c2e7"},
+    {file = "azure_kusto_data-6.0.6.tar.gz", hash = "sha256:225321b9d3e9c56f0b46bda6182ffd6cf0e38d721d8ef6638d9a4b2b28fee4e5"},
 ]
 
 [package.dependencies]
