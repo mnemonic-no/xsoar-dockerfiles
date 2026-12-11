@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "de5f8306166f15ba56875c7d733b2ae67f4d58fef3cab412a7999a13cb24ee19"
+            "sha256": "9dd973ff0eb469f10cff6bc5a132b82d3b02502dae106c8a4c8d678fb08c7cb3"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -330,11 +330,11 @@
         },
         "circuitbreaker": {
             "hashes": [
-                "sha256:1a4baee510f7bea3c91b194dcce7c07805fe96c4423ed5594b75af438531d084",
-                "sha256:87ba6a3ed03fdc7032bc175561c2b04d52ade9d5faf94ca2b035fbdc5e6b1dd1"
+                "sha256:ad5309114688abcf19552c740cffc06808ddb801d73bb88109e33e1454a442e8",
+                "sha256:bc9ad52f09b18ebd0a30f2de2a3f34f6330bb331f9bf997b135fea8984b2f98c"
             ],
-            "markers": "python_version >= '3.7'",
-            "version": "==2.1.3"
+            "markers": "python_version >= '3.10'",
+            "version": "==2.2.0"
         },
         "crc32c": {
             "hashes": [
@@ -632,11 +632,11 @@
         },
         "idna": {
             "hashes": [
-                "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
-                "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+                "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed",
+                "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
             ],
-            "markers": "python_version >= '3.9'",
-            "version": "==3.20"
+            "markers": "python_version >= '3.10'",
+            "version": "==3.22"
         },
         "multidict": {
             "hashes": [
@@ -797,12 +797,12 @@
         },
         "oci": {
             "hashes": [
-                "sha256:1cc6f08bee5a7a501e526d184b85d31c596e4ee49a1fbe6e22d07f98b88b626f",
-                "sha256:fbd327206c8b1c5c85ae2892135b0af37678b7bc1c58de353da844fb668025c6"
+                "sha256:309787eb324c24a5ddc35d67e29f116c7b66a7bc91bb6faac94682793e1c5016",
+                "sha256:a598016aaf368689304927daac1c79e2f41ecfa62c92a91cd6d70d017c0f2af4"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.6'",
-            "version": "==2.193.0"
+            "version": "==2.194.0"
         },
         "propcache": {
             "hashes": [
@@ -966,11 +966,11 @@
         },
         "pyopenssl": {
             "hashes": [
-                "sha256:28dfcce0162b9211413e26dfbfdf1d24317fbeba18fc93c12400a1856b2a0bc7",
-                "sha256:f0eb0cb2d581d3ad2b9c489468485e7f2ab6727d08401bcf9d824c3caddf3c1c"
+                "sha256:390635a570ced549027a8cad18315b2a08c6c6fa06a71d6ad0cd3bb40bb1fcaa",
+                "sha256:4bac4bdf7c4a8004318afbf6291b0a67da0ac5c83c70a277215cd7a846f5df1c"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==26.4.0"
+            "version": "==26.5.1"
         },
         "python-dateutil": {
             "hashes": [
