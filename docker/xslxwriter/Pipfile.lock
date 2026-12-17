@@ -18,12 +18,12 @@
     "default": {
         "xlsxwriter": {
             "hashes": [
-                "sha256:3512f4210622d4040e0f2882e2caf7263a3fd8be876704304314f0e275377fea",
-                "sha256:da62fecb24fdd0f003c874c86109b9e1245ae89533052745ab85a085eb2b04d7"
+                "sha256:685797489e0a88470efa96c433ff463e0991edd136ca85f99811f549947efe0b",
+                "sha256:eca2c42e07de1b00a7c32154661c7b52b198cb0efa37774e3d2c4b5d79125593"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.8'",
-            "version": "==3.3.4"
+            "version": "==3.3.6"
         }
     },
     "develop": {}
