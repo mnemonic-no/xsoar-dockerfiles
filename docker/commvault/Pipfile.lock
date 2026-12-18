@@ -50,12 +50,12 @@
         },
         "fastapi": {
             "hashes": [
-                "sha256:896f48462042bb4f162147eb8fac7e858753dc1f486765709baf105d70e4fc5b",
-                "sha256:dd94d4128319c1e1d50535ab023ab698f850a4d2822f0e181747b46f4ff3c0ab"
+                "sha256:8d1c9698383b146ec270dbe27d117371d899e0976f703e2b4c404eadc0308e3e",
+                "sha256:d1fb01eb0cd91bb28f9363dd7b5f836e51d38df9d03361fe936d968354cb3d28"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==0.165.0"
+            "version": "==0.168.1"
         },
         "gevent": {
             "hashes": [
@@ -207,11 +207,11 @@
         },
         "idna": {
             "hashes": [
-                "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
-                "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+                "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed",
+                "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
             ],
-            "markers": "python_version >= '3.9'",
-            "version": "==3.20"
+            "markers": "python_version >= '3.10'",
+            "version": "==3.22"
         },
         "lark-parser": {
             "hashes": [
@@ -221,11 +221,11 @@
         },
         "opentelemetry-api": {
             "hashes": [
-                "sha256:2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34",
-                "sha256:d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4"
+                "sha256:8d740299afccbd592fce4e3b37cb48f5f4719ed1ace5415b6e5db9654725ad16",
+                "sha256:fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==1.45.2"
+            "version": "==1.46.2"
         },
         "pydantic": {
             "hashes": [
