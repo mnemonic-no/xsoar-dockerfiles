@@ -434,12 +434,12 @@
         },
         "uvicorn": {
             "hashes": [
-                "sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c",
-                "sha256:bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d"
+                "sha256:438461e63406d4d7688c70cfe5b83ac9bbb3dae0554e653fe4d154c64665603e",
+                "sha256:fa388b2da85283ab6fe2d656cff2c5e067c510b10db907ef71b5903deca4c62f"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==0.55.0"
+            "version": "==0.58.0"
         },
         "zope.event": {
             "hashes": [
